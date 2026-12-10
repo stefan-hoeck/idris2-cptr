@@ -34,7 +34,7 @@ depends = base
         , cptr
 ```
 
-For direct use of the linear programming utilities in the examples below,
+For direct use of the linear mutable references in the examples below,
 include `ref1` in your application's dependencies as well.
 
 The library builds native support code, so Bash, Make, a C compiler, and the
@@ -226,7 +226,7 @@ initialized. Write values before reading them. Use `calloc1` or `calloc` when
 zero-initialized storage is required. An all-zero byte representation need
 not be a meaningful initialized value for every foreign type.
 
-The `b` index selects the appropriate cleanup interface; it does not change
+The `b` index selects the appropriate cleanup interface, it does not change
 the allocation layout. The allocation functions are polymorphic in `b`.
 
 ### Immutable array views
@@ -479,7 +479,7 @@ struct-gen -i timespec.txt
 ```
 
 Use `-C` and `-I` to omit setters from the C and Idris output respectively.
-The generated C fragments include size reporting and field-access functions;
+The generated C fragments include size reporting and field-access functions,
 the Idris fragments include foreign declarations and pointer wrappers.
 
 The output is a starting point, not a complete standalone binding. In
