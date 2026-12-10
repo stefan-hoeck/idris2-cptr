@@ -608,4 +608,7 @@ verification that the native scrubbing operation overwrites the allocation
 before it is freed. Both ordinary and scrubbing generic arrays are exercised
 by the round-trip properties.
 
-A separate `cptr-profile` package in `profile/` contains profiling code.
+## Profiling
+
+The `profile/` directory contains a pack project for profiling
+against the [array](https://github.com/stefan-hoeck/idris2-array) library.
