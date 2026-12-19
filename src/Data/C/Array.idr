@@ -205,11 +205,11 @@ public export %inline
   sizeof_ = cast n * sizeof a
 
 export %inline
-unsafeUnwrap : CArray s n a -> AnyPtr
+unsafeUnwrap : PrimCArray s b n a -> AnyPtr
 unsafeUnwrap = ptr
 
 export %inline
-unsafeWrap : AnyPtr -> CArray s n a
+unsafeWrap : AnyPtr -> PrimCArray s b n a
 unsafeWrap = PCA
 
 public export

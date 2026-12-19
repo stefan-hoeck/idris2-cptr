@@ -150,11 +150,11 @@ public export
 CArray8IOS n = PrimCArray8 World True n
 
 export %inline
-unsafeUnwrap : CArray8 s n -> AnyPtr
+unsafeUnwrap : PrimCArray8 s b n -> AnyPtr
 unsafeUnwrap = ptr
 
 export %inline
-unsafeWrap : AnyPtr -> CArray8 s n
+unsafeWrap : AnyPtr -> PrimCArray8 s b n
 unsafeWrap = PCA8
 
 --------------------------------------------------------------------------------
